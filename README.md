@@ -115,8 +115,4 @@ Total runtime: ~5 minutes on Colab's free CPU.
 └── (creditcard.csv — downloaded from Kaggle, not committed)
 ```
 
----
 
-## Acknowledgments
-
-Dataset provided by the Machine Learning Group at Université Libre de Bruxelles (ULB). Inspired by Krish Naik's *Complete Data Science, Machine Learning, DL, NLP Bootcamp* — algorithms taught there were applied here on a real-world problem to build a portfolio piece.
