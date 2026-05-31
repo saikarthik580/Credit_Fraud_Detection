@@ -1,0 +1,56 @@
+# Data files (downloaded separately from Kaggle, not committed)
+*.csv
+*.tsv
+*.zip
+*.gz
+*.parquet
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# Environment variables / secrets
+.env
+*.env
+.envrc
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Model artifacts (usually too large for git)
+*.pkl
+*.joblib
+*.h5
+*.model
+*.bin
+models/
+
+# Logs and temp files
+*.log
+logs/
+tmp/
+temp/
+
+# OS files
+Thumbs.db
+desktop.ini
